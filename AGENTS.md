@@ -44,7 +44,7 @@ src/
     app.config.server.ts — adds server rendering
     app.routes.ts    — single route: '' → HomeComponent
   environments/      — environment.ts (links, contact data), variables.ts (production) / variables.development.ts (dev, swapped by fileReplacements)
-  assets/img/        — photos and project screenshots (one subfolder per project); the World of Warcraft addons use `fps-latency-meter/`, `dead-ui/` and `tacotip-mop/` (the screenshots of each addon README, in README order; the repeated "Addon out of date" tip image is left out on purpose); the streaming projects use `canal-avuuna/` (the site's share image), `fate-of-the-adventurers/` (a selection of the Twitch README screenshots) and `wow-chat-overlay/` (captured from its demo mode); `prayers/` holds captures of the current PWA and `music-player/` captures of the 2.1.0 desktop app
+  assets/img/        — photos and project screenshots (one subfolder per project); the World of Warcraft addons use `fps-latency-meter/`, `dead-ui/` and `tacotip-mop/` (the screenshots of each addon README, in README order; the repeated "Addon out of date" tip image is left out on purpose); the streaming projects use `canal-avuuna/` (phone screenshots of the live site, browser bars cropped), `fate-of-the-adventurers/` (a selection of the Twitch README screenshots) and `wow-chat-overlay/` (captured from its demo mode); `prayers/` holds captures of the current PWA and `music-player/` captures of the 2.1.0 desktop app
   assets/svg/        — technology/flag/contact icons, named after the technology key
 server.ts            — Express SSR server (Vercel / `serve:ssr`)
 server.js            — plain Express static server behind `pnpm start` / `pnpm preview`

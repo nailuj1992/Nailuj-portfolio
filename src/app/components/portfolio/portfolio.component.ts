@@ -218,7 +218,31 @@ export class PortfolioComponent extends SlideNavigation {
     this.slidesCanalAvuuna = [
       {
         url: 'assets/img/canal-avuuna/img1.webp',
-        title: 'Avuuna & Náiluj'
+        title: 'Home: the channel and its official links'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img2.webp',
+        title: 'Home: videos, clips and stories'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img3.webp',
+        title: 'Channel videos synchronized from YouTube'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img4.webp',
+        title: 'YouTube playlists'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img5.webp',
+        title: 'Twitch clips'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img6.webp',
+        title: 'The stories of Avuuna'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img7.webp',
+        title: 'A story with its prologue, books and chapters'
       }
     ];
 

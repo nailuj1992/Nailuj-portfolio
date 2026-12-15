@@ -157,7 +157,7 @@ describe('PortfolioComponent', () => {
     expect(el.textContent).toContain('Avuuna & Náiluj: channel website');
     expect(el.textContent).toContain('The Fate of the Adventurers');
     expect(el.textContent).toContain('WoW Chat Overlay');
-    expect(component.slidesCanalAvuuna.length).toBe(1);
+    expect(component.slidesCanalAvuuna.length).toBe(7);
     expect(component.slidesFateOfTheAdventurers.length).toBe(10);
     expect(component.slidesWowChatOverlay.length).toBe(3);
     expect(component.slidesPrayersProject.length).toBe(10);
