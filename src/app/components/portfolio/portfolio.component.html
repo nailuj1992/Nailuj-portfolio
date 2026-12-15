@@ -33,18 +33,21 @@
                 <div class="carousel-text">
                     <span class="description left">{{getText("description-music-player")}}</span>
 
-                    <app-image-slider [slides]="slidesMusicPlayer" [indicatorsVisible]="false" [animationSpeed]="0"
+                    <app-image-slider [slides]="slidesMusicPlayer" [animationSpeed]="300"
                         class="carousel-center"></app-image-slider>
                 </div>
 
                 <div class="technologies-item">
                     <img alt="java" src="assets/svg/java.svg" class="tech-icon">
+                    <img alt="maven" src="assets/svg/maven.svg" class="tech-icon">
                     <img alt="git" src="assets/svg/git.svg" class="tech-icon">
                 </div>
 
-                <div class="">
+                <div class="button button-group">
                     <a mat-flat-button color="primary" class="portfolio-link" href="{{env.repoMusicPlayerUrl}}"
-                        target="_blank">{{getText("link-project")}}</a>
+                        target="_blank" rel="noopener">{{getText("link-project")}}</a>
+                    <a mat-stroked-button color="primary" class="portfolio-link live-link" href="{{env.musicPlayerReleasesUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-download-windows")}}</a>
                 </div>
             </div>
         </div>

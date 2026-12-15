@@ -59,12 +59,17 @@ export class PortfolioComponent extends SlideNavigation {
 
     this.slidesMusicPlayer = [
       {
-        url: 'assets/img/music-player/img1.png',
-        title: 'Basic Music Player'
-      }, {
-        url: 'assets/img/music-player/img2.png',
-        title: 'Basic Music Player'
+        url: 'assets/img/music-player/img1.webp',
+        title: 'Playing a song from the playlist'
       },
+      {
+        url: 'assets/img/music-player/img2.webp',
+        title: 'File menu: songs, folders and M3U/M3U8 playlists'
+      },
+      {
+        url: 'assets/img/music-player/img3.webp',
+        title: 'Keyboard shortcuts'
+      }
     ];
 
     this.slidesPrayersProject = [

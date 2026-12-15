@@ -161,6 +161,7 @@ describe('PortfolioComponent', () => {
     expect(component.slidesFateOfTheAdventurers.length).toBe(10);
     expect(component.slidesWowChatOverlay.length).toBe(3);
     expect(component.slidesPrayersProject.length).toBe(10);
+    expect(component.slidesMusicPlayer.length).toBe(3);
   });
 
   it('should translate the streaming section', async () => {
@@ -171,12 +172,13 @@ describe('PortfolioComponent', () => {
     expect(el.textContent).toContain('VISITAR EL SITIO');
   });
 
-  it('should link the streaming projects and the prayers app to their repositories and live versions', async () => {
+  it('should link the streaming projects, the music player and the prayers app to their repositories and live versions', async () => {
     const el = await render(enUS);
     const hrefs = (selector: string) =>
       Array.from(el.querySelectorAll<HTMLAnchorElement>(selector)).map(a => a.getAttribute('href'));
 
     expect(hrefs('a.live-link')).toEqual([
+      environment.musicPlayerReleasesUrl,
       environment.catholicPrayersPlayStoreUrl,
       environment.catholicPrayersWebAppUrl,
       environment.canalAvuunaSiteUrl,
@@ -197,7 +199,7 @@ describe('PortfolioComponent', () => {
     await render(enUS);
     for (const key of [
       'portfolio-streaming', 'link-google-play', 'link-web-app', 'link-visit-site', 'link-frontend-code',
-      'link-backend-code', 'link-manual-version-code', 'link-try-manual-version', 'link-setup-page',
+      'link-backend-code', 'link-download-windows', 'link-manual-version-code', 'link-try-manual-version', 'link-setup-page',
       'title-canal-avuuna', 'description-canal-avuuna',
       'title-fate-of-the-adventurers', 'description-fate-of-the-adventurers',
       'title-wow-chat-overlay', 'description-wow-chat-overlay',

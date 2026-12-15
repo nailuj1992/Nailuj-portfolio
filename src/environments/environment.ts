@@ -36,6 +36,7 @@ export const environment = {
     canalAvuunaSiteUrl: 'https://canal-avuuna.vercel.app/',
     fateManualLiveUrl: 'https://nailuj1992.github.io/fate-of-the-adventurers-manual/',
     wowChatOverlaySetupUrl: 'https://nailuj1992.github.io/wow-chat-overlay/config.html',
+    musicPlayerReleasesUrl: 'https://github.com/nailuj1992/BasicMusicPlayer/releases/latest',
     catholicPrayersPlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.prayers.app',
     catholicPrayersWebAppUrl: 'https://nailuj1992.github.io/OracionesCatolicas/',
 
