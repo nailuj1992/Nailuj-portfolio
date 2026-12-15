@@ -28,7 +28,7 @@ describe('PortfolioComponent', () => {
   it('should render the featured projects with a screenshot slider each', async () => {
     const el = await render(enUS);
     expect(el.querySelector('.title')?.textContent).toContain('My projects');
-    expect(el.querySelectorAll('app-image-slider').length).toBe(7);
+    expect(el.querySelectorAll('app-image-slider').length).toBe(10);
   });
 
   it('should translate the section title', async () => {
@@ -38,7 +38,7 @@ describe('PortfolioComponent', () => {
 
   it('should link every project to its repository', async () => {
     const el = await render(enUS);
-    const links = Array.from(el.querySelectorAll<HTMLAnchorElement>('a.portfolio-link:not(.curseforge-link)'));
+    const links = Array.from(el.querySelectorAll<HTMLAnchorElement>('a.portfolio-link:not(.curseforge-link):not(.live-link)'));
     expect(links.length).toBeGreaterThan(0);
     for (const link of links) {
       expect(link.getAttribute('href')).toMatch(/^https:\/\/(github\.com|bitbucket\.org)\//);
@@ -90,6 +90,9 @@ describe('PortfolioComponent', () => {
         ...component.slidesFpsLatencyMeter,
         ...component.slidesDeadUi,
         ...component.slidesTacoTipMop,
+        ...component.slidesCanalAvuuna,
+        ...component.slidesFateOfTheAdventurers,
+        ...component.slidesWowChatOverlay,
       ].map(slide => slide.url),
     ]);
     for (const url of urls) {
@@ -100,7 +103,8 @@ describe('PortfolioComponent', () => {
 
   it('should list the World of Warcraft addons with the screenshots of their READMEs', async () => {
     const el = await render(enUS);
-    expect(el.querySelector('.subsection-title')?.textContent).toContain('World of Warcraft addons');
+    const subsections = Array.from(el.querySelectorAll('.subsection-title')).map(span => span.textContent);
+    expect(subsections).toContain('World of Warcraft addons');
     expect(el.textContent).toContain('FPS & Latency Meter');
     expect(el.textContent).toContain('Dead UI');
     expect(el.textContent).toContain('TacoTip for Mists of Pandaria');
@@ -128,7 +132,8 @@ describe('PortfolioComponent', () => {
 
   it('should translate the addons section', async () => {
     const el = await render(esES);
-    expect(el.querySelector('.subsection-title')?.textContent).toContain('Addons de World of Warcraft');
+    const subsections = Array.from(el.querySelectorAll('.subsection-title')).map(span => span.textContent);
+    expect(subsections).toContain('Addons de World of Warcraft');
     expect(el.querySelector('a.curseforge-link')?.textContent).toContain('DESCARGAR EN CURSEFORGE');
   });
 
@@ -139,6 +144,65 @@ describe('PortfolioComponent', () => {
       'title-fps-latency-meter', 'description-fps-latency-meter',
       'title-dead-ui', 'description-dead-ui',
       'title-tacotip-mop', 'description-tacotip-mop',
+    ]) {
+      expect(getText(key, enUS)).not.toContain('Missing location', key);
+      expect(getText(key, esES)).not.toContain('Missing location', key);
+    }
+  });
+
+  it('should list the streaming projects with their screenshots', async () => {
+    const el = await render(enUS);
+    const subsections = Array.from(el.querySelectorAll('.subsection-title')).map(span => span.textContent);
+    expect(subsections).toContain('Streaming and content creation');
+    expect(el.textContent).toContain('Avuuna & Náiluj: channel website');
+    expect(el.textContent).toContain('The Fate of the Adventurers');
+    expect(el.textContent).toContain('WoW Chat Overlay');
+    expect(component.slidesCanalAvuuna.length).toBe(7);
+    expect(component.slidesFateOfTheAdventurers.length).toBe(10);
+    expect(component.slidesWowChatOverlay.length).toBe(3);
+    expect(component.slidesPrayersProject.length).toBe(10);
+    expect(component.slidesMusicPlayer.length).toBe(3);
+  });
+
+  it('should translate the streaming section', async () => {
+    const el = await render(esES);
+    const subsections = Array.from(el.querySelectorAll('.subsection-title')).map(span => span.textContent);
+    expect(subsections).toContain('Streaming y creación de contenido');
+    expect(el.textContent).toContain('El destino de los aventureros');
+    expect(el.textContent).toContain('VISITAR EL SITIO');
+  });
+
+  it('should link the streaming projects, the music player and the prayers app to their repositories and live versions', async () => {
+    const el = await render(enUS);
+    const hrefs = (selector: string) =>
+      Array.from(el.querySelectorAll<HTMLAnchorElement>(selector)).map(a => a.getAttribute('href'));
+
+    expect(hrefs('a.live-link')).toEqual([
+      environment.musicPlayerReleasesUrl,
+      environment.catholicPrayersPlayStoreUrl,
+      environment.catholicPrayersWebAppUrl,
+      environment.canalAvuunaSiteUrl,
+      environment.fateManualLiveUrl,
+      environment.wowChatOverlaySetupUrl,
+    ]);
+    expect(hrefs('a.portfolio-link')).toEqual(jasmine.arrayContaining([
+      environment.repoCatholicPrayersUrl,
+      environment.repoCanalAvuunaFrontendUrl,
+      environment.repoCanalAvuunaBackendUrl,
+      environment.repoFateTwitchUrl,
+      environment.repoFateManualUrl,
+      environment.repoWowChatOverlayUrl,
+    ]));
+  });
+
+  it('should only use translation keys that exist in both languages for the streaming projects', async () => {
+    await render(enUS);
+    for (const key of [
+      'portfolio-streaming', 'link-google-play', 'link-web-app', 'link-visit-site', 'link-frontend-code',
+      'link-backend-code', 'link-download-windows', 'link-manual-version-code', 'link-try-manual-version', 'link-setup-page',
+      'title-canal-avuuna', 'description-canal-avuuna',
+      'title-fate-of-the-adventurers', 'description-fate-of-the-adventurers',
+      'title-wow-chat-overlay', 'description-wow-chat-overlay',
     ]) {
       expect(getText(key, enUS)).not.toContain('Missing location', key);
       expect(getText(key, esES)).not.toContain('Missing location', key);

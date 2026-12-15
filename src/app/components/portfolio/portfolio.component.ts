@@ -27,6 +27,9 @@ export class PortfolioComponent extends SlideNavigation {
   slidesFpsLatencyMeter: ImageSlide[];
   slidesDeadUi: ImageSlide[];
   slidesTacoTipMop: ImageSlide[];
+  slidesCanalAvuuna: ImageSlide[];
+  slidesFateOfTheAdventurers: ImageSlide[];
+  slidesWowChatOverlay: ImageSlide[];
 
   slidesOthers: OtherProject[];
   animationSpeed = 300;
@@ -56,42 +59,59 @@ export class PortfolioComponent extends SlideNavigation {
 
     this.slidesMusicPlayer = [
       {
-        url: 'assets/img/music-player/img1.png',
-        title: 'Basic Music Player'
-      }, {
-        url: 'assets/img/music-player/img2.png',
-        title: 'Basic Music Player'
+        url: 'assets/img/music-player/img1.webp',
+        title: 'Playing a song from the playlist'
       },
+      {
+        url: 'assets/img/music-player/img2.webp',
+        title: 'File menu: songs, folders and M3U/M3U8 playlists'
+      },
+      {
+        url: 'assets/img/music-player/img3.webp',
+        title: 'Keyboard shortcuts'
+      }
     ];
 
     this.slidesPrayersProject = [
       {
-        url: 'assets/img/prayers/img1.jpeg',
+        url: 'assets/img/prayers/img1.webp',
         title: 'Home'
-      }, {
-        url: 'assets/img/prayers/img2.jpeg',
+      },
+      {
+        url: 'assets/img/prayers/img2.webp',
         title: 'Special prayers'
-      }, {
-        url: 'assets/img/prayers/img3.jpeg',
-        title: 'Mysteries of the day - Holy Rosary'
-      }, {
-        url: 'assets/img/prayers/img4.jpeg',
-        title: 'Hail Mary - Holy Rosary'
-      }, {
-        url: 'assets/img/prayers/img5.jpeg',
-        title: 'Christmas Novena days'
-      }, {
-        url: 'assets/img/prayers/img6.jpeg',
-        title: 'Joys for all days - Christmas Novena'
-      }, {
-        url: 'assets/img/prayers/img7.jpeg',
+      },
+      {
+        url: 'assets/img/prayers/img3.webp',
+        title: 'Holy Rosary: mysteries of the day'
+      },
+      {
+        url: 'assets/img/prayers/img4.webp',
+        title: 'Holy Rosary: short reflection on the mystery'
+      },
+      {
+        url: 'assets/img/prayers/img5.webp',
+        title: 'Holy Rosary: Hail Mary counter'
+      },
+      {
+        url: 'assets/img/prayers/img6.webp',
+        title: 'Christmas Novena: days'
+      },
+      {
+        url: 'assets/img/prayers/img7.webp',
+        title: 'Christmas Novena: aspirations for the coming of the Child Jesus'
+      },
+      {
+        url: 'assets/img/prayers/img8.webp',
         title: 'Simple prayers'
-      }, {
-        url: 'assets/img/prayers/img8.jpeg',
-        title: 'Simple prayers - Magnificat'
-      }, {
-        url: 'assets/img/prayers/img9.jpeg',
-        title: 'Settings: Language selector (Spanish and English)'
+      },
+      {
+        url: 'assets/img/prayers/img9.webp',
+        title: 'Simple prayers: Magnificat'
+      },
+      {
+        url: 'assets/img/prayers/img10.webp',
+        title: 'Settings: language (English or Spanish)'
       }
     ];
 
@@ -192,6 +212,95 @@ export class PortfolioComponent extends SlideNavigation {
       {
         url: 'assets/img/tacotip-mop/img9.png',
         title: 'Options: tooltip style'
+      }
+    ];
+
+    this.slidesCanalAvuuna = [
+      {
+        url: 'assets/img/canal-avuuna/img1.webp',
+        title: 'Home: the channel and its official links'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img2.webp',
+        title: 'Home: videos, clips and stories'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img3.webp',
+        title: 'Channel videos synchronized from YouTube'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img4.webp',
+        title: 'YouTube playlists'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img5.webp',
+        title: 'Twitch clips'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img6.webp',
+        title: 'The stories of Avuuna'
+      },
+      {
+        url: 'assets/img/canal-avuuna/img7.webp',
+        title: 'A story with its prologue, books and chapters'
+      }
+    ];
+
+    this.slidesFateOfTheAdventurers = [
+      {
+        url: 'assets/img/fate-of-the-adventurers/img1.webp',
+        title: 'Connected to the Twitch chat'
+      },
+      {
+        url: 'assets/img/fate-of-the-adventurers/img2.webp',
+        title: 'Participants pasted and validated'
+      },
+      {
+        url: 'assets/img/fate-of-the-adventurers/img3.webp',
+        title: 'Prizes and timings'
+      },
+      {
+        url: 'assets/img/fate-of-the-adventurers/img4.webp',
+        title: 'Introduction of the Celestial'
+      },
+      {
+        url: 'assets/img/fate-of-the-adventurers/img5.webp',
+        title: 'Selection animation'
+      },
+      {
+        url: 'assets/img/fate-of-the-adventurers/img6.webp',
+        title: 'Waiting for the chat message'
+      },
+      {
+        url: 'assets/img/fate-of-the-adventurers/img7.webp',
+        title: 'Winner confirmed by chat'
+      },
+      {
+        url: 'assets/img/fate-of-the-adventurers/img8.webp',
+        title: 'Twitch connection lost: nobody is declared absent'
+      },
+      {
+        url: 'assets/img/fate-of-the-adventurers/img9.webp',
+        title: 'Absent participant'
+      },
+      {
+        url: 'assets/img/fate-of-the-adventurers/img10.webp',
+        title: 'Final screen'
+      }
+    ];
+
+    this.slidesWowChatOverlay = [
+      {
+        url: 'assets/img/wow-chat-overlay/img1.webp',
+        title: 'Twitch chat shown as WoW channels'
+      },
+      {
+        url: 'assets/img/wow-chat-overlay/img2.webp',
+        title: 'Twitch and YouTube together, in Spanish and with class colors'
+      },
+      {
+        url: 'assets/img/wow-chat-overlay/img3.webp',
+        title: 'Setup page with live preview'
       }
     ];
 
