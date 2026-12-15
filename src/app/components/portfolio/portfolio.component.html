@@ -62,13 +62,19 @@
 
                 <div class="technologies-item">
                     <img alt="java" src="assets/svg/java.svg" class="tech-icon">
-                    <img alt="git" src="assets/svg/git.svg" class="tech-icon">
                     <img alt="gradle" src="assets/svg/gradle.svg" class="tech-icon">
+                    <img alt="typescript" src="assets/svg/typescript.svg" class="tech-icon">
+                    <img alt="react" src="assets/svg/react.svg" class="tech-icon">
+                    <img alt="git" src="assets/svg/git.svg" class="tech-icon">
                 </div>
 
-                <div class="button">
+                <div class="button button-group">
                     <a mat-flat-button color="primary" class="portfolio-link" href="{{env.repoCatholicPrayersUrl}}"
-                        target="_blank">{{getText("link-project")}}</a>
+                        target="_blank" rel="noopener">{{getText("link-project")}}</a>
+                    <a mat-stroked-button color="primary" class="portfolio-link live-link" href="{{env.catholicPrayersPlayStoreUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-google-play")}}</a>
+                    <a mat-stroked-button color="primary" class="portfolio-link live-link" href="{{env.catholicPrayersWebAppUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-web-app")}}</a>
                 </div>
             </div>
 
@@ -91,6 +97,99 @@
                 <div class="button">
                     <a mat-flat-button color="primary" class="portfolio-link" href="{{env.repoBasic2dGame}}"
                         target="_blank">{{getText("link-project")}}</a>
+                </div>
+            </div>
+        </div>
+
+        <span class="subsection-title">{{getText("portfolio-streaming")}}</span>
+
+        <div class="portfolio-row">
+            <div class="portfolio-item">
+                <span class="subtitle">{{getText("title-canal-avuuna")}}</span>
+
+                <div class="carousel-text">
+                    <app-image-slider [slides]="slidesCanalAvuuna" [indicatorsVisible]="false" [animationSpeed]="0"
+                        class="carousel-center"></app-image-slider>
+
+                    <span class="description right">{{getText("description-canal-avuuna")}}</span>
+                </div>
+
+                <div class="technologies-item">
+                    <img alt="java" src="assets/svg/java.svg" class="tech-icon">
+                    <img alt="springboot" src="assets/svg/springboot.svg" class="tech-icon">
+                    <img alt="postgresql" src="assets/svg/postgresql.svg" class="tech-icon">
+                    <img alt="supabase" src="assets/svg/supabase.svg" class="tech-icon">
+                    <img alt="typescript" src="assets/svg/typescript.svg" class="tech-icon">
+                    <img alt="vue" src="assets/svg/vue.svg" class="tech-icon">
+                    <img alt="quasar" src="assets/svg/quasar.svg" class="tech-icon">
+                    <img alt="git" src="assets/svg/git.svg" class="tech-icon">
+                </div>
+
+                <div class="button button-group">
+                    <a mat-stroked-button color="primary" class="portfolio-link live-link" href="{{env.canalAvuunaSiteUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-visit-site")}}</a>
+                    <a mat-flat-button color="primary" class="portfolio-link" href="{{env.repoCanalAvuunaFrontendUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-frontend-code")}}</a>
+                    <a mat-flat-button color="primary" class="portfolio-link" href="{{env.repoCanalAvuunaBackendUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-backend-code")}}</a>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <span class="subtitle">{{getText("title-fate-of-the-adventurers")}}</span>
+
+                <div class="carousel-text">
+                    <span class="description left">{{getText("description-fate-of-the-adventurers")}}</span>
+
+                    <app-image-slider [slides]="slidesFateOfTheAdventurers" [animationSpeed]="300"
+                        class="carousel-center"></app-image-slider>
+                </div>
+
+                <div class="technologies-item">
+                    <img alt="javascript" src="assets/svg/javascript.svg" class="tech-icon">
+                    <img alt="nodejs" src="assets/svg/nodejs.svg" class="tech-icon">
+                    <img alt="html" src="assets/svg/html.svg" class="tech-icon">
+                    <img alt="css" src="assets/svg/css.svg" class="tech-icon">
+                    <img alt="twitch" src="assets/svg/twitch.svg" class="tech-icon">
+                    <img alt="git" src="assets/svg/git.svg" class="tech-icon">
+                </div>
+
+                <div class="button button-group">
+                    <a mat-flat-button color="primary" class="portfolio-link" href="{{env.repoFateTwitchUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-project")}}</a>
+                    <a mat-flat-button color="primary" class="portfolio-link" href="{{env.repoFateManualUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-manual-version-code")}}</a>
+                    <a mat-stroked-button color="primary" class="portfolio-link live-link" href="{{env.fateManualLiveUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-try-manual-version")}}</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio-row">
+            <div class="portfolio-item">
+                <span class="subtitle">{{getText("title-wow-chat-overlay")}}</span>
+
+                <div class="carousel-text">
+                    <app-image-slider [slides]="slidesWowChatOverlay" [animationSpeed]="300"
+                        class="carousel-center"></app-image-slider>
+
+                    <span class="description right">{{getText("description-wow-chat-overlay")}}</span>
+                </div>
+
+                <div class="technologies-item">
+                    <img alt="javascript" src="assets/svg/javascript.svg" class="tech-icon">
+                    <img alt="html" src="assets/svg/html.svg" class="tech-icon">
+                    <img alt="css" src="assets/svg/css.svg" class="tech-icon">
+                    <img alt="twitch" src="assets/svg/twitch.svg" class="tech-icon">
+                    <img alt="youtube" src="assets/svg/youtube.svg" class="tech-icon">
+                    <img alt="git" src="assets/svg/git.svg" class="tech-icon">
+                </div>
+
+                <div class="button button-group">
+                    <a mat-flat-button color="primary" class="portfolio-link" href="{{env.repoWowChatOverlayUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-project")}}</a>
+                    <a mat-stroked-button color="primary" class="portfolio-link live-link" href="{{env.wowChatOverlaySetupUrl}}"
+                        target="_blank" rel="noopener">{{getText("link-setup-page")}}</a>
                 </div>
             </div>
         </div>

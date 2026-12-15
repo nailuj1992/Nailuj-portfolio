@@ -27,6 +27,17 @@ export const environment = {
     repoFpsLatencyMeterUrl: 'https://github.com/nailuj1992/FpsLatencyMeter',
     repoTacoTipMopUrl: 'https://github.com/nailuj1992/TacoTip-for-MoP',
     repoDeadUiUrl: 'https://github.com/nailuj1992/DeadUI',
+    repoCanalAvuunaFrontendUrl: 'https://github.com/nailuj1992/canal-avuuna-frontend',
+    repoCanalAvuunaBackendUrl: 'https://github.com/nailuj1992/canal-avuuna-backend',
+    repoFateTwitchUrl: 'https://github.com/nailuj1992/fate-of-the-adventurers-twitch',
+    repoFateManualUrl: 'https://github.com/nailuj1992/fate-of-the-adventurers-manual',
+    repoWowChatOverlayUrl: 'https://github.com/nailuj1992/wow-chat-overlay',
+
+    canalAvuunaSiteUrl: 'https://canal-avuuna.vercel.app/',
+    fateManualLiveUrl: 'https://nailuj1992.github.io/fate-of-the-adventurers-manual/',
+    wowChatOverlaySetupUrl: 'https://nailuj1992.github.io/wow-chat-overlay/config.html',
+    catholicPrayersPlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.prayers.app',
+    catholicPrayersWebAppUrl: 'https://nailuj1992.github.io/OracionesCatolicas/',
 
     curseForgeFpsLatencyMeterUrl: 'https://www.curseforge.com/wow/addons/fps-latency-meter',
     curseForgeTacoTipMopUrl: 'https://www.curseforge.com/wow/addons/tacotip-for-mop',
